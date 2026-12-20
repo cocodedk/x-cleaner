@@ -2,7 +2,7 @@
   "name": "x-cleaner",
   "version": "0.0.0",
   "private": true,
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "description": "Local Chromium-driven cleanup tool for your own X.com replies. No API tokens, no third-party server, no password automation.",
   "homepage": "https://x-cleaner.cocode.dk/",
